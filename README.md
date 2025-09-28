@@ -1,73 +1,56 @@
-# Welcome to your Lovable project
+https://GuardMyTrip.netlify.app
+---
 
-## Project info
+# Tourist Safety System
 
-**URL**: https://lovable.dev/projects/eff19f57-45f6-45a9-bb7c-de459dce0eb9
+## Overview
 
-## How can I edit this code?
+This project is a **React + TypeScript web app** built with **Vite, Tailwind CSS, and shadcn-ui**.
+It’s designed to provide a smooth, modern UI and can be extended or customized as needed.
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use Lovable**
+### Prerequisites
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/eff19f57-45f6-45a9-bb7c-de459dce0eb9) and start prompting.
+Make sure you have the following installed:
 
-Changes made via Lovable will be committed automatically to this repo.
+* [Node.js](https://nodejs.org/) (use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) to manage versions)
+* npm or yarn
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+### Installation & Setup
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 1. Clone the repository
+git clone <YOUR_REPO_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 2. Move into the project folder
+cd tourist-safety-system
 
-# Step 3: Install the necessary dependencies.
-npm i
+# 3. Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will run locally with hot reloading enabled.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Project Structure
 
-**Use GitHub Codespaces**
+* **Vite** – Lightning-fast bundler and dev server
+* **React + TypeScript** – Component-based architecture with type safety
+* **Tailwind CSS** – Utility-first CSS for styling
+* **shadcn-ui** – Prebuilt accessible UI components
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Editing the Project
 
-## What technologies are used for this project?
+You can make changes using:
 
-This project is built with:
+* **Your IDE (VS Code recommended)** → edit locally and push changes with Git
+* **GitHub** → edit files directly and commit
+* **GitHub Codespaces** → cloud-based dev environment with everything preconfigured
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Deployment
 
-## How can I deploy this project?
+To deploy the project, push your changes to the repository and use your preferred deployment platform (Vercel, Netlify, etc.).
 
-Simply open [Lovable](https://lovable.dev/projects/eff19f57-45f6-45a9-bb7c-de459dce0eb9) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
